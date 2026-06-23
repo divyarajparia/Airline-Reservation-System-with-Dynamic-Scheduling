@@ -147,7 +147,7 @@ def bookings():
     
     user_result = db.session.execute(user_query, {'user_id': current_user.user_id}).fetchone()
 
-    first_name, last_name, email = user_result if user_result else ("N/A", "N/A", "N/A", "N/A")
+    first_name, last_name, email = user_result if user_result else ("N/A", "N/A", "N/A")
 
     user_info = {
         "first_name": first_name,
@@ -640,7 +640,7 @@ def payments():
         session['total_price'] = total_price
 
 
-        print("Seat details: ",select_seats)
+        print("Seat details: ", seat_details)
         print('Number of passangers: ', session['num_passengers'])
         print("flight info: ", flight_info)
         print("base Price info: ", base_price)
